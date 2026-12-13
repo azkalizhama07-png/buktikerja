@@ -1,0 +1,15 @@
+{
+  "name": "buktikerja",
+  "version": "1.0.0",
+  "description": "Intelligent Contract orisinal untuk kontribusi GenLayer Builder (Season 2). Status: **persiapan lokal saja** — belum di-deploy, belum ada transaksi, belum submit ke Portal. Wallet agent publik yang disiapkan: `0x7B96572320F3c311D6827C08b43BE02c576A07fE` (tidak dipakai di tahap ini).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "genlayer-js": "2.2.1"
+  }
+}
